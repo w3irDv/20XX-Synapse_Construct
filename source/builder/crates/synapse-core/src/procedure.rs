@@ -1266,9 +1266,7 @@ pub fn add_known_base(
         .file_name()
         .map(|n| n.to_string_lossy().into_owned())
         .unwrap_or_default();
-    log.text(format!(
-        "Boot-test {bname} first (Dolphin; MMU on, Fastmem off):"
-    ));
+    log.text(format!("Boot-test {bname} first (Dolphin):"));
     log.text("  it boots; a type-4 CPU attacks and wavedashes; Z + D-Up opens the menu; the mod's own features still work.");
     if !ask("Did the built ISO pass that boot test?") {
         log.info("not confirmed: nothing added");
@@ -1370,7 +1368,7 @@ fn verify(
 
 fn boot_checklist(profile: &str, log: &mut Log) {
     log.text("");
-    log.text("Boot check (Dolphin; MMU on, Fastmem off):");
+    log.text("Boot check (Dolphin):");
     log.text("  1. VS mode, set a CPU to type 4 (any level): it attacks and wavedashes.");
     log.text("  2. Z + D-Up opens the CPU config menu; the D-pad changes the CPU type (toast).");
     if profile == "vanilla" {

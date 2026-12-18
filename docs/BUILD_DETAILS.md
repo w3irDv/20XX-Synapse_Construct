@@ -77,8 +77,7 @@ The checks prove the AI can be **installed** safely. They can't prove the mod's 
 a match: how the mod changed the fighters, the CPU logic or the memory it uses later. For an untested ISO, the **boot
 test** is the real acceptance:
 
-1. In Dolphin (closest to a console: Config → Advanced → enable MMU, disable Fastmem), start VS mode with a CPU set
-   to type 4, any level: it attacks and wavedashes.
+1. In Dolphin, start VS mode with a CPU set to type 4, any level: it attacks and wavedashes.
 2. Hold **Z** and press **D-Up**: the CPU config menu opens. Z + D-Left / D-Right changes the CPU type.
 3. Try a few of the mod's own features; on vanilla-like mods, Tournament Mode still starts.
 

@@ -1,5 +1,7 @@
 # profile	section_file	section_size	section_sha256	section_va	new_entry	expected_entry	placement	mex_cave_zero	static_top
 # One row per AI-only injection profile. Values are hex (0x...) or decimal; see knowledge/reference/REF_MINIMAL_BUILD.md section 4.
-vanilla	sections/vanilla.aionly.bin	34084	4465742c5203ada915e07995c1032106e9fd297d7da0adda0a960b2f47648453	0x80484800	0x80484800	0x8000522C	static	0	0x817F60C4
-hybrid64	sections/hybrid64.aionly.bin	34084	b00fe3a59f945ff453b2d7002f8d336b4ae10d19985874945a5d8c98def47cd3	0x80486600	0x80486600	0x80484800	static	0	0x817F60C4
-mex	sections/mex.aionly.bin	34280	b41ac38fc5cd2a9a0c879fe1c5c9a792d58719c84b713707d338bbf53394b3d4	0x80484800	0x80484800	0x8000522C	dynamic	1	-
+vanilla	sections/vanilla.aionly.bin	48232	f0d42672f3ca8155618a3a1bbd74711dd6e0a224c6d7feb7f08e01c13481feb3	0x80484800	0x80484800	0x8000522C	static	0	0x817F60C8
+hybrid64	sections/hybrid64.aionly.bin	48232	812daf929ee9017a731b33a30dadd86cfcaa1e7da48147fe4b0d260bd69c1fbd	0x80486600	0x80486600	0x80484800	static	0	0x817F60C8
+hybrid64v	sections/hybrid64v.aionly.bin	48232	85654618e36eca8fb8e35d02ef65a01d2d22a5ae063812d5f9d43d5f618002dd	0x80484800	0x80484800	0x8000522C	static	0	0x817F60C8
+mex	sections/mex.aionly.bin	48432	73f1840b8c8c4024283cb6540cb23197d3947513d8c81529eed68f64385f605e	0x80484800	0x80484800	0x8000522C	dynamic	1	-
+silly	sections/silly.aionly.bin	48232	07a1d62ff2ac44faa1f8d7cb0f6fd0e2cec677128781ee34ec9e2df01e4656f1	0x80484800	0x80484800	0x8000522C	static	0	0x817F60C8

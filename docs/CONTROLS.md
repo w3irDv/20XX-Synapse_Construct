@@ -149,8 +149,8 @@ When none of these happens, the CPU falls back to its other options.
 
 ### Page 5: `<20XX CPU RULES>`
 
-Four rules the 20XX Training Pack applies to its CPUs, each with its own line. On m-ex mods (Akaneia, SSBM ACE and
-other m-ex builds) the page has a fifth line, ADDED FIGHTERS PLAY AS.
+Four rules the 20XX Training Pack applies to its CPUs, each with its own line, and KEEP THE LEDGE, one of Synapse's own.
+On m-ex mods (Akaneia, SSBM ACE and other m-ex builds) the page also has ADDED FIGHTERS PLAY AS.
 
 | Line | Values | Default | What it sets |
 |---|---|---|---|
@@ -159,6 +159,7 @@ other m-ex builds) the page has a fifth line, ADDED FIGHTERS PLAY AS.
 | BLOCK FALCON RAPID JAB | YES, NO | YES | YES: a Captain Falcon CPU never starts its rapid jab (it can still jab) |
 | BLOCK SHEIK/ZELDA TRANSFORM | YES, NO | YES | YES: a Sheik or Zelda CPU never transforms with down-B |
 | ADDED FIGHTERS PLAY AS *(m-ex only)* | CAPTAIN FALCON, PEACH, MARTH, PIKACHU, FALCO, FOX, DK, YOUNG LINK, DR. MARIO, GAME & WATCH, ZELDA, MARIO, ROY, OFF (VANILLA AI) | DK | which original character's 20XX tactics a fighter the mod added uses when it is a type-4 CPU (it still uses its own moves). OFF: added fighters play with the game's normal CPU instead. Applies from the next frame, kept until you turn the console off (a soft reset keeps it) |
+| KEEP THE LEDGE | YES, NO | YES | YES: a type-4 CPU that grabs the ledge stays on it while its opponent can still reach that ledge, so it can't be grabbed (every character but the Ice Climbers). NO: it leaves the ledge as soon as it would otherwise |
 
 ## Random pools (Full package)
 

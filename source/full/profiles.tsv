@@ -1,12 +1,12 @@
 # profile	variant	section_file	section_size	section_sha256	section_va	new_entry	expected_entry	placement	mex_cave_zero	static_top	strip
 # One row per (Full profile, variant). strip = '-' or the strips.tsv profile; knowledge/spec/SPEC_RELEASE_FULL_PACK.md section 3.1.
-vanilla	full	sections/vanilla.full.bin	49440	fc4ba68a07799874cc90e5758427d3623c5a34774d39b2678a9fcbdf8760321f	0x80484800	0x80484800	0x8000522C	static	0	0x817F60C4	-
-vanilla	full.wii-non-crt	sections/vanilla.full.wii-non-crt.bin	49636	d23cd845b471229a1302b2a541a4cece57344c766bba5e9fee414f5f7060b9bb	0x80484800	0x80484800	0x8000522C	static	0	0x817F60C4	-
-hybrid64	full	sections/hybrid64.full.bin	49404	4e01d7bf409418007298c8477813c7db9b9e3a505f2b151e78dcbbc432087269	0x80486600	0x80486600	0x80484800	static	0	0x817F60C4	hybrid64
-hybrid64	full.wii-non-crt	sections/hybrid64.full.wii-non-crt.bin	49600	b5c03abbfdccd9863032da0caa45c5ff0250ef9be1f2cab2e1c027aa52ef3531	0x80486600	0x80486600	0x80484800	static	0	0x817F60C4	hybrid64
-hybrid64v	full	sections/hybrid64v.full.bin	49404	cd5dc2a80d1ef1c98fe555848cc4bb9b56393b629378f840ac4c36f8214a4923	0x80484800	0x80484800	0x8000522C	static	0	0x817F60C4	hybrid64v
-hybrid64v	full.wii-non-crt	sections/hybrid64v.full.wii-non-crt.bin	49600	ffa210ca4f60758045a755c8261120a191cf38c0427332c6d358e7a243f770bc	0x80484800	0x80484800	0x8000522C	static	0	0x817F60C4	hybrid64v
-mex	full	sections/mex.full.bin	48628	80084a9020b04d11010d35584f5215a57b2e5eb5d76eebbfdea2e738c9bd02c9	0x80484800	0x80484800	0x8000522C	dynamic	1	-	-
-mex	full.wii-non-crt	sections/mex.full.wii-non-crt.bin	48824	dc815d7ec569e095271483dc2a371337887004f5996d1976428274e38abb8683	0x80484800	0x80484800	0x8000522C	dynamic	1	-	-
-silly	full	sections/silly.full.bin	47592	651869164aa57c9a197f4877bc01e3db9d1895659ed742e77c6ebc9e909f65a1	0x80484800	0x80484800	0x8000522C	static	0	0x817F60C4	-
-silly	full.wii-non-crt	sections/silly.full.wii-non-crt.bin	47788	3b78627948c5ccf4162ee8d43e69c44d4a7b0398012e6599f7bec1df1dfb4393	0x80484800	0x80484800	0x8000522C	static	0	0x817F60C4	-
+vanilla	full	sections/vanilla.full.bin	63596	a015ebcdc4b525bad8fc45d523ddeae934b945f59c31bb07e784f97f91220dae	0x80484800	0x80484800	0x8000522C	static	0	0x817F60C8	-
+vanilla	full.wii-non-crt	sections/vanilla.full.wii-non-crt.bin	63792	67aa0a2dd08d4e252fff8bcaf05bb8c5837af5e65aecf607ae8487201c5b89f7	0x80484800	0x80484800	0x8000522C	static	0	0x817F60C8	-
+hybrid64	full	sections/hybrid64.full.bin	63560	5f4b6abb16ca584b26014a7ab8e30611b6867b23d0705216ea6a8a42df2fb77f	0x80486600	0x80486600	0x80484800	static	0	0x817F60C8	hybrid64
+hybrid64	full.wii-non-crt	sections/hybrid64.full.wii-non-crt.bin	63756	816cace7fd7e48ae2f27392c6bf18f8ed2df5701888e8c015cc8b6ff2dd10233	0x80486600	0x80486600	0x80484800	static	0	0x817F60C8	hybrid64
+hybrid64v	full	sections/hybrid64v.full.bin	63560	28ade69509706370a433ade7edadd4af7823f50feb2bda8a3a5452dcce87cf2a	0x80484800	0x80484800	0x8000522C	static	0	0x817F60C8	hybrid64v
+hybrid64v	full.wii-non-crt	sections/hybrid64v.full.wii-non-crt.bin	63756	67bbed758f01435d96b07d6444479e211f4e4b5fd64e9b54141daac2ffe56bf2	0x80484800	0x80484800	0x8000522C	static	0	0x817F60C8	hybrid64v
+mex	full	sections/mex.full.bin	62784	5d9b50a4b5cc5acd25bde786ef62fd21fe022558249b92abc3b22ca68da02abd	0x80484800	0x80484800	0x8000522C	dynamic	1	-	-
+mex	full.wii-non-crt	sections/mex.full.wii-non-crt.bin	62980	94d87c15dbc7cb22fd1c3c07a8b70c1beb942c57c45f890cade010302bb126f0	0x80484800	0x80484800	0x8000522C	dynamic	1	-	-
+silly	full	sections/silly.full.bin	61748	825c3200a7d0b925b86b0d808d66c51bbd69d4e67a71d84cae75d77dab6017d2	0x80484800	0x80484800	0x8000522C	static	0	0x817F60C8	-
+silly	full.wii-non-crt	sections/silly.full.wii-non-crt.bin	61944	6b0d257e9da39fb4730d58be803db34323223c16bc381a1af2a2ef056f81e2ca	0x80484800	0x80484800	0x8000522C	static	0	0x817F60C8	-

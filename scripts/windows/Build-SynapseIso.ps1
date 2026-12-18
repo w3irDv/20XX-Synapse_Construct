@@ -471,7 +471,7 @@ function Get-Plan($iso, [int64]$newSize) {   # plans P1-P3
 # ---- report ------------------------------------------------------------------------------------------
 function Show-BootChecklist([string]$profile) {
     Write-Host ''
-    Write-Host 'Boot check (Dolphin; MMU on, Fastmem off):'
+    Write-Host 'Boot check (Dolphin):'
     Write-Host '  1. VS mode, set a CPU to type 4 (any level): it attacks and wavedashes.'
     Write-Host '  2. Z + D-Up opens the CPU config menu; the D-pad changes the CPU type (toast).'
     if ($profile -eq 'vanilla') { Write-Host '  3. Tournament Mode still starts from the main menu.' }
@@ -620,7 +620,7 @@ function Invoke-AddKnownBase([string]$srcPath, [string]$builtPath, $c) {
 
     if (-not (Test-Interactive)) { Fail 1 '-AddKnownBase asks you to confirm a boot test: run it from a console' 'USAGE' }
     Write-Host ''
-    Write-Host ("Boot-test {0} first (Dolphin; MMU on, Fastmem off):" -f (Split-Path -Leaf $builtPath))
+    Write-Host ("Boot-test {0} first (Dolphin):" -f (Split-Path -Leaf $builtPath))
     Write-Host '  it boots; a type-4 CPU attacks and wavedashes; Z + D-Up opens the menu; the mod''s own features still work.'
     if (-not (Ask-YesNo 'Did the built ISO pass that boot test?')) { Info 'not confirmed: nothing added'; return }
     $bname = '{0} (added locally {1:yyyy-MM-dd})' -f [IO.Path]::GetFileNameWithoutExtension($srcPath), (Get-Date)

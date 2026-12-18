@@ -615,7 +615,7 @@ get_plan() {       # plans P1-P3 -> PLAN PLAN_DOL PLAN_FST
 # ---- report ------------------------------------------------------------------------------------------
 show_boot_checklist() {
     echo ''
-    echo 'Boot check (Dolphin; MMU on, Fastmem off):'
+    echo 'Boot check (Dolphin):'
     echo '  1. VS mode, set a CPU to type 4 (any level): it attacks and wavedashes.'
     echo '  2. Z + D-Up opens the CPU config menu; the D-pad changes the CPU type (toast).'
     if [ "$1" = vanilla ]; then echo '  3. Tournament Mode still starts from the main menu.'; fi
@@ -775,7 +775,7 @@ add_known_base() {   # --add-known-base: an UNKNOWN but eligible source DOL -> $
 
     if [ ! -t 0 ]; then die 1 '--add-known-base asks you to confirm a boot test: run it from a terminal' USAGE; fi
     echo ''
-    echo "Boot-test $(basename -- "$built") first (Dolphin; MMU on, Fastmem off):"
+    echo "Boot-test $(basename -- "$built") first (Dolphin):"
     echo "  it boots; a type-4 CPU attacks and wavedashes; Z + D-Up opens the menu; the mod's own features still work."
     if ! ask_yes_no 'Did the built ISO pass that boot test?'; then info 'not confirmed: nothing added'; return 0; fi
     bname=$(basename -- "$src"); bname="${bname%.*} (added locally $(date +%Y-%m-%d))"

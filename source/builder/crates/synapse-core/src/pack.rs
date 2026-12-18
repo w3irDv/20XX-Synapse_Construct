@@ -376,7 +376,7 @@ mod tests {
         let mut log = Log::default();
         let c = Pack::load(PackKind::Common, &mut log).unwrap();
         let f = Pack::load(PackKind::Full, &mut log).unwrap();
-        assert_eq!(c.profiles.len(), 3);
+        assert_eq!(c.profiles.len(), 5);
         assert_eq!(f.profiles.len(), 10);
         assert!(c.sites.iter().all(|s| s.profile.is_none()));
         assert!(f.profile("hybrid64", Some("full")).unwrap().strip.is_some());

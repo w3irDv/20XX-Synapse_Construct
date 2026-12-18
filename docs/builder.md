@@ -95,7 +95,7 @@ The exit codes are the same for every front end: [`BUILD_DETAILS.md` 6](BUILD_DE
 
 ## Boot check
 
-In Dolphin (closest to a console: Config → Advanced → enable MMU, disable Fastmem):
+In Dolphin:
 
 1. VS mode, set a CPU to type 4 (any level): it attacks and wavedashes.
 2. Hold **Z** and press **D-Up**: the CPU config menu opens. Z + D-Left / D-Right changes the CPU type (a message shows
@@ -124,7 +124,7 @@ After building an untested ISO, the builder shows a **REPORT** block (the window
 
 ```text
 == REPORT (untested ISO: copy this block when you report how it went)
-  release data : 13d3d184ff70
+  release data : a45290c5a6d9
   iso          : SSBM 0.91 ULTRA v2.4.iso (1438710620 B)
   game code    : SHA-256 540d0552… (not in known_dols.tsv)
   profile      : mex

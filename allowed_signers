@@ -1,1 +1,4 @@
+# current key (Synapse 0.3.0 and later)
+w3irDv namespaces="file" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPwhNuwqv9VugW50pKRtfEJWF4Rs6KQIyR1LvLKHGKlv
+# previous key (Synapse 0.1.0 to 0.2.0; retired 2026-12-18)
 w3irDv namespaces="file" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAbDAS8z4C6mPmKzCouSwjT1Wz5zdfpsLPnd9I5hsGB6

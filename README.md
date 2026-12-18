@@ -35,10 +35,10 @@ Engine to any other mod and enjoy the best of both worlds? That's what Synapse i
 | Way | What you get | Where | How-to |
 |---|---|---|---|
 | **Synapse Builder** (recommended) | a window (and a console tool) for Windows and Linux; **AI-only** or **Full** package; nothing to install | [Releases](https://github.com/w3irDv/20XX-Synapse_Construct/releases): `synapse-builder-…-windows-x64.zip`, `…-linux-x64.tar.gz` | [docs/builder.md](docs/builder.md) |
-| **xdelta patches** | **Full** package for the 7 tested ISOs (vanilla 1.02, hybrid.64, Silly Melee, SSBM ACE, Akaneia): a script recognises your ISO and patches it; Windows, Linux and macOS (tested on macOS 14, Apple silicon) | [Releases](https://github.com/w3irDv/20XX-Synapse_Construct/releases): `synapse-xdelta-…zip` | [docs/xdelta.md](docs/xdelta.md) |
+| **xdelta patches** | **Full** package for the tested ISOs (vanilla 1.02, hybrid.64, Silly Melee, SSBM ACE, Akaneia), and the improved AI for the **20XX Hack Pack 5.0.2**: a script recognises your ISO and patches it; Windows, Linux and macOS (tested on macOS 14, Apple silicon) | [Releases](https://github.com/w3irDv/20XX-Synapse_Construct/releases): `synapse-xdelta-…zip` | [docs/xdelta.md](docs/xdelta.md) |
 | **AI-only scripts** | AI-only package, with only the shell your system already has (PowerShell, bash or zsh); Windows, Linux and macOS (tested on macOS 14, Apple silicon) | [Releases](https://github.com/w3irDv/20XX-Synapse_Construct/releases): `synapse-scripts-…-ai-only.zip`, or the [`scripts/windows`](scripts/windows/) / [`scripts/linux`](scripts/linux/) / [`scripts/macos`](scripts/macos/) folders | [Windows](docs/scripts-windows.md) · [Linux](docs/scripts-linux.md) · [macOS](docs/scripts-macos.md) |
 
-**The two packages:**
+**The two packages** (20XX is a case of its own: [below](#20xx-hack-pack)):
 
 - **AI-only**: everything listed above, except the Full-only QoL hacks. Output `<name>.aionly.iso`.
 - **Full**: AI-only plus the **GLOBAL CONFIGURATION** menu and the community features, each switched on or off **in
@@ -56,9 +56,15 @@ Engine to any other mod and enjoy the best of both worlds? That's what Synapse i
   - also tested: SSBM Custom Stages Expansion 0.91, SSBM ULTRA v2.4 CSE 0.91, Arcade Melee Demo 2.0;
   - another mod built on NTSC 1.02, if it passes the builder's checks ([how the builders judge an ISO](docs/BUILD_DETAILS.md)).
 
-  20XX itself is not supported. Compressed images (`.nkit.iso`, `.rvz`, `.ciso`, `.wbfs`) must first be converted to
+  The 20XX Hack Pack 5.0.2 has its own patch ([below](#20xx-hack-pack)); the Builder and the scripts don't take it. Compressed images (`.nkit.iso`, `.rvz`, `.ciso`, `.wbfs`) must first be converted to
   a plain ISO with Dolphin (right-click the game → Convert File… → ISO).
 - Free disk space for one more copy of your ISO (1.4–1.7 GB).
+
+## 20XX Hack Pack
+
+20XX 5.0.2 already has its AI, menus and CPU rules, so Synapse changes one thing on it: the AI itself, replaced by Synapse's
+improved version (the CPU falls off the stage and wastes its recovery far less often). 20XX's own menus and settings stay in
+charge. It comes as an **xdelta patch** only: [docs/xdelta.md](docs/xdelta.md). Output `<name>.aionly.iso`.
 
 ## Quick start
 

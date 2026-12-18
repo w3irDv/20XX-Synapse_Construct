@@ -1,12 +1,12 @@
-# Synapse xdelta patches (Full package)
+# Synapse xdelta patches
 
 `synapse-xdelta-<version>.zip` (on the [Releases](https://github.com/w3irDv/20XX-Synapse_Construct/releases) page)
-turns a Melee ISO you already have into the **Synapse Full** build, with nothing to install. A script recognises your
-ISO, asks which build you want, applies the patch with the bundled `xdelta3` and checks the result. Your ISO is never
+turns a Melee ISO you already have into the **Synapse Full** build (the 20XX Hack Pack: into 20XX with the Synapse AI), with
+nothing to install. A script recognises your ISO, asks which build you want, applies the patch with the bundled `xdelta3` and checks the result. Your ISO is never
 changed; the new one is written next to it.
 
 The patches only work on the exact ISOs below. For anything else (another version of a mod, or a mod you added
-stages or characters to) use the [Synapse Builder](builder.md): it reads the ISO itself and handles any eligible mod.
+stages or characters to) use the [Synapse Builder](builder.md): it reads the ISO itself and handles any eligible mod (not 20XX).
 
 ## Supported ISOs
 
@@ -18,11 +18,11 @@ Each one exactly as its mod distributes it (the mod's own patch applied to a cle
 | hybrid.64 v3.2 (Slippi build) | `4010968baa7197dc58c2ba337f3bdc2c` | hybrid.64's `PATCH_Slippi.xdelta` |
 | hybrid.64 v3.2 (vanilla build) | `736609b48086cb33476cf627cb24f427` | hybrid.64's `PATCH_vanilla.xdelta` |
 | Silly Melee v1.01 | `4c2d0559365533b252cad8caf406a94e` | `Silly Melee v1.01 GALE01.xdelta` |
-| SSBM ACE v2.0.0 | `1f4a4faeb35f486c7d56b467b20cc54c` | ACE's v2.0 patcher |
 | SSBM ACE v2.0.1 | `436b346bc5e698909cb50953032c22ce` | ACE's v2.0.1 builder |
 | Akaneia v1.0.1 | `8252729b0d37999fcb39534f68010d80` | the Akaneia 1.0.1 builder |
+| 20XX Hack Pack 5.0.2 | `d926ba5b39551f5245fd655bc1dfeb3f` | 20XXHP 5.0.2's own installer |
 
-Not supported: 20XX, compressed images (`.rvz`, `.nkit.iso`, `.ciso`, `.wbfs`: in Dolphin, right-click the game >
+Not supported: SSBM ACE v2.0.0 (update it to v2.0.1, or use the [Synapse Builder](builder.md), which takes it), other 20XX versions, compressed images (`.rvz`, `.nkit.iso`, `.ciso`, `.wbfs`: in Dolphin, right-click the game >
 **Convert File…** > **ISO** first), and an ISO that already has Synapse (the script says so).
 
 ## The two builds
@@ -31,6 +31,10 @@ Not supported: 20XX, compressed images (`.rvz`, `.nkit.iso`, `.ciso`, `.wbfs`: i
 |---|---|---|
 | **1) Dolphin or a console, any screen** (default) | Dolphin, a GameCube, or a Wii on a CRT | `<name>.full.iso` |
 | **2) Wii on a flat screen** | a real Wii on an LCD / flat screen: adds **Force 480p** and tauKhan's **Polling Drift + Full Visual Buffer fix** (removes polling drift and one frame of visual lag); both always on | `<name>.full.wii-non-crt.iso` |
+
+**20XX Hack Pack:** there is a single build, so the script doesn't ask. It replaces 20XX's AI with Synapse's improved version and
+changes nothing else: 20XX's own menus, settings and CPU rules work as before, and the rest of the Full package isn't added. Output
+`<name>.aionly.iso`, 36 KB larger than the original.
 
 What the Full package contains and how to use it in game: the [front page](../README.md) and [CONTROLS](CONTROLS.md).
 
